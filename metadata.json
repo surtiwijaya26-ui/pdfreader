@@ -1,0 +1,6 @@
+{
+  "name": "Editor PDF Lengkap & Gratis",
+  "description": "Platform edit PDF gratis dengan fitur lengkap: edit teks, gambar, tanda tangan, coretan, gabung/pisah PDF, konversi gambar ke PDF, kompresi, rotasi, hapus halaman, watermark, serta ekstraksi teks bertenaga AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
